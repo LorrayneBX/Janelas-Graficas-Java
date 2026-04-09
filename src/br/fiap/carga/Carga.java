@@ -25,7 +25,7 @@ public class Carga {
         return random.nextDouble(50,200);
     }
 
-    public String getDos(){
+    public String getDados(){
         String aux = "";
         aux += "ID: " + id + "\n";
         aux += "Destino: " + destino + "\n";
